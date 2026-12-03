@@ -1,5 +1,3 @@
-import pytest
-
 from zegar import Zegar
 
 
@@ -37,8 +35,3 @@ def test_add():
     assert w.godzina == 15
     assert w.minuta == 26
     assert w.sekunda == 37
-
-
-# Uruchomienie testów za pomocą pytest
-if __name__ == "__main__":
-    pytest.main()
