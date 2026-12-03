@@ -272,6 +272,9 @@ project:
           children:
           - file: zadania/zestaw-07/cena-towar-filtry.md
           - file: zadania/zestaw-07/zestaw.md
+        - title: Zestaw 8 — Testowanie
+          children:
+          - file: zadania/zestaw-08/testy-jednostkowe.md
         #   title: Zestaw 7 — System plików
         #   children:
         #   - file: zadania/zestaw-07/system-plikow.md
@@ -558,13 +561,13 @@ project:
     - zadania/zestaw-05
     - zadania/zestaw-06
     - zadania/zestaw-07
-    - zadania/zestaw-08
-    - zadania/zestaw-09
-    - zadania/uzupelniajace
+    - zadania/zestaw-08/zestaw-08
+    # - zadania/zestaw-09
+    # - zadania/uzupelniajace
     - zadania/zestaw-01/zestaw-01
     - materialy/notebooki
     - materialy/notebooki-pdf
-    - materialy/kod
+    # - materialy/kod
 site:
   template: book-theme
   options:
