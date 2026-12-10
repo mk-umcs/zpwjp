@@ -275,6 +275,9 @@ project:
         - title: Zestaw 8 — Testowanie
           children:
           - file: zadania/zestaw-08/testy-jednostkowe.md
+        - title: Zestaw 9 — Właściwości, metody statyczne, dziedziczenie
+          children:
+          - file: zadania/zestaw-09/prezenty-pojazdy.md
         #   title: Zestaw 7 — System plików
         #   children:
         #   - file: zadania/zestaw-07/system-plikow.md
