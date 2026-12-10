@@ -5,7 +5,7 @@
 * {download}`01-klasy-obiekty.ipynb </notebooki/01-klasy-obiekty/01-klasy-obiekty.ipynb>` &mdash; materiały w formacie Jupyter Notebook
 * {download}`01-klasy-obiekty.pdf </notebooki-pdf/01-klasy-obiekty.pdf>` &mdash; materiały w formacie PDF
 
-* [Uruchom notebook](https://mybinder.org/v2/gh/mk-umcs/zpwjp/HEAD?urlpath=%2Fdoc%2Ftree%2Fmaterialy%2Fnotebooki%2F01-klasy-obiekty%2F01-klasy-obiekty.ipynb) — interaktywna wersja materiału  ([`mybinder.org`](https://mybinder.org/)).
+* [Uruchom notebook](https://mybinder.org/v2/gh/mk-umcs/zpwjp/HEAD?urlpath=%2Fdoc%2Ftree%2Fmaterialy%2Fnotebooki%2F01-klasy-obiekty%2F01-klasy-obiekty.ipynb) — interaktywna wersja materiału  ([`mybinder.org`](https://mybinder.org/))
 
 
 ## Inne przydatne zasoby
