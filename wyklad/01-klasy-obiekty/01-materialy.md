@@ -9,6 +9,7 @@
 
 
 ## Inne przydatne zasoby
+
 - The Python Tutorial ([`docs.python.org/3/tutorial/`](https://docs.python.org/3/tutorial/)):
     - [9. Classes](https://docs.python.org/3/tutorial/classes.html)
         - [9.3. A First Look at Classes](https://docs.python.org/3/tutorial/classes.html#a-first-look-at-classes)

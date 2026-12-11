@@ -20,7 +20,7 @@
 - {download}`02-referencje-kopie-wyklad-2.pdf </notebooki-pdf/02-referencje-kopie-wyklad-2.pdf>` — materiały w formacie PDF
 - [Uruchom notebook](https://mybinder.org/v2/gh/mk-umcs/zpwjp/HEAD?urlpath=%2Fdoc%2Ftree%2Fmaterialy%2Fnotebooki%2F02-referencje-kopie%2F02-referencje-kopie-wyklad-2.ipynb) — interaktywna wersja materiału  ([`mybinder.org`](https://mybinder.org/))
 
-## Dodatkowe tematy (nieomawiane na wykładzie)
+## Dodatkowe tematy (nieobowiązkowe)
 
 ### Wartość i tożsamość obiektów
 

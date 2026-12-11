@@ -112,6 +112,20 @@ project:
             file: wyklad/06-polimorfizm/06-odpowiedzi.md
         - title: 6.3. Różne zasoby
           file: wyklad/06-polimorfizm/06-materialy.md
+      - title: 7. Metody specjalne
+        children:
+        - title: 7.1 Wykład
+          children:
+          - file: wyklad/07-metody-specjalne/07-1-operatory.ipynb
+          - file: wyklad/07-metody-specjalne/07-2-ulamki-typy.ipynb
+          - file: wyklad/07-metody-specjalne/07-3-sekwencje.ipynb
+        - title: 7.2 Podsumowanie
+          children: []
+        - title: 7.3 Różne zasoby
+          file: wyklad/07-metody-specjalne/07-materialy.md
+        - title: 7.4 Dodatkowe materiały
+          children:
+          - file: wyklad/07-metody-specjalne/07-4-wywolywalne.ipynb
         # - title: 6.4. Dodatkowe materiały
         #   children:
         #   - file: wyklad/06-polimorfizm/06-prostokat-kwadrat.ipynb

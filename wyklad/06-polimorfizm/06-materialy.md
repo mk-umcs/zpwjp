@@ -29,6 +29,7 @@
 - Python built-ins reference ([docs.python.org/3/builtins/index.html](https://docs.python.org/3/builtins/index.html)):
     - [`isinstance`](https://docs.python.org/3/builtins/functions.html#isinstance)
     - [`super`](https://docs.python.org/3/builtins/functions.html#super)
+    - [`object`](https://docs.python.org/3/builtins/functions.html#object)
     - [Exception hierarchy](https://docs.python.org/3/builtins/exceptions.html#exception-hierarchy)
 
 - The Python standard library ([docs.python.org/3/library/index.html](https://docs.python.org/3/library/index.html))
