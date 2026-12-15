@@ -126,6 +126,16 @@ project:
         - title: 7.4 Dodatkowe materiały
           children:
           - file: wyklad/07-metody-specjalne/07-4-wywolywalne.ipynb
+      - title: 8. Składowe klasy i statyczne
+        children:
+        - title: 8.1 Wykład
+          children:
+          - file: wyklad/08-skladowe-statyczne/08-1-pola-klasy.ipynb
+          - file: wyklad/08-skladowe-statyczne/08-2-metody-klasy.ipynb
+        - title: 8.2 Podsumowanie
+          children: []
+        - title: 8.3 Różne zasoby
+          file: wyklad/08-skladowe-statyczne/08-materialy.md
         # - title: 6.4. Dodatkowe materiały
         #   children:
         #   - file: wyklad/06-polimorfizm/06-prostokat-kwadrat.ipynb
